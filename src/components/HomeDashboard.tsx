@@ -13,7 +13,8 @@ import {
   Plus,
   FileText,
   Activity,
-  CheckCircle2
+  CheckCircle2,
+  Cpu
 } from 'lucide-react';
 import { Patient } from '../types/clinical';
 
@@ -320,6 +321,40 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
               </span>
             </div>
           </div>
+        </div>
+
+        {/* Enterprise Hardware & HP Wolf Fleet Governance Featured Module Card */}
+        <div
+          onClick={() => onSelectView('edge-compliance')}
+          className="bg-white rounded-2xl p-6 border border-blue-200 shadow-xs hover:shadow-md hover:border-blue-400 transition-all cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-5 group"
+        >
+          <div className="flex items-start gap-4">
+            <div className="w-12 h-12 rounded-xl bg-blue-50 text-[#2054b0] border border-blue-100 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+              <Cpu className="w-6 h-6" />
+            </div>
+            <div className="space-y-1">
+              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                <span className="font-semibold text-blue-700">Enterprise Hardware &amp; Edge Governance</span>
+                <span aria-hidden="true">·</span>
+                <span>NIST AI RMF 1.0</span>
+                <span aria-hidden="true">·</span>
+                <span>ISO/IEC 42001</span>
+                <span aria-hidden="true">·</span>
+                <span>Zero-Trust Privacy</span>
+              </div>
+              <h3 className="text-lg font-bold text-slate-900 group-hover:text-[#2054b0] transition-colors">
+                HP Wolf &amp; Edge Hardware Compliance Suite
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-500 max-w-2xl leading-relaxed">
+                Switch between Standard Enterprise AI, HP Wolf Edge &amp; Endpoint AI (NPU isolation, firmware attestation), and High-Risk Physical Systems (3D printing thermal telemetry) with HCAI verification and SIEM audit exports.
+              </p>
+            </div>
+          </div>
+
+          <span className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#2054b0] group-hover:bg-[#19438e] text-white font-semibold text-xs sm:text-sm rounded-xl transition-colors whitespace-nowrap shrink-0 self-start md:self-center">
+            <span>Open Edge Governance</span>
+            <ArrowRight className="w-4 h-4" />
+          </span>
         </div>
 
         {/* Bottom Banner Card matching HomeScreen_HiFi_WF.png */}

@@ -8,6 +8,7 @@ import { RiskCalculator } from './components/RiskCalculator';
 import { ExplainabilityViewer } from './components/ExplainabilityViewer';
 import { SafeAiSuite } from './components/SafeAiSuite';
 import { ReportsAnalytics } from './components/ReportsAnalytics';
+import { EdgeHardwareCompliance } from './components/EdgeHardwareCompliance';
 import { AddPatientModal } from './components/AddPatientModal';
 import { OrderDispatchModal } from './components/OrderDispatchModal';
 import { LiveFdaLookupModal } from './components/LiveFdaLookupModal';
@@ -117,6 +118,10 @@ export function App() {
             patients={patients}
             onSelectView={setCurrentView}
           />
+        )}
+
+        {currentView === 'edge-compliance' && (
+          <EdgeHardwareCompliance onSelectView={setCurrentView} />
         )}
       </main>
 
