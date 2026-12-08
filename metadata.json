@@ -1,6 +1,6 @@
 {
   "name": "HCAI Compliance Assistant",
-  "description": "AI-Powered Clinical Safety & Compliance Assistant for training, risk assessment, and explainable clinical decision support.",
+  "description": "Human-centered AI governance platform for clinical and regulated enterprise workflows, medication safety, and NIST AI RMF compliance.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

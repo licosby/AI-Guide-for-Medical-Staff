@@ -23,7 +23,7 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'treatment-analyzer', label: 'Treatment Plans' },
     { id: 'risk-calculator', label: 'Risk Calculator' },
     { id: 'explainability', label: 'Explainability' },
-    { id: 'safe-ai', label: 'Safe-AI Learning' },
+    { id: 'safe-ai', label: 'Safe-AI Governance' },
     { id: 'edge-compliance', label: 'Edge & Fleet AI' },
   ];
 

@@ -122,7 +122,7 @@ export function evaluateTreatmentPlan(input: PlanEvaluationInput): RiskAnalysis 
           title: `Direct Allergy Conflict: ${med.name}`,
           summary: `Patient has documented allergy: ${allg.allergen} (${allg.severity} — ${allg.reaction}).`,
           detailedReason: `Chart records severe allergic manifestation: "${allg.reaction}". Prescribing this agent violates standard Joint Commission National Patient Safety Goals.`,
-          clinicalGuideline: 'JCAHO National Patient Safety Goal NPSG.03.06.01',
+          clinicalGuideline: 'The Joint Commission (TJC) National Patient Safety Goal NPSG.03.06.01',
           impactScore: 30,
           sourceItem: med.name
         });
@@ -189,7 +189,7 @@ export function evaluateTreatmentPlan(input: PlanEvaluationInput): RiskAnalysis 
         title: `Informed Consent Verification Required`,
         summary: `Invasive procedure(s) planned (${invasiveProcedures.map(p => p.name).join(', ')}) without verified signed consent.`,
         detailedReason: `Hospital compliance guidelines mandate documented, signed informed consent discussing risks, benefits, and alternatives prior to invasive procedures.`,
-        clinicalGuideline: 'JCAHO Ethics & Rights Standard RI.01.03.01',
+        clinicalGuideline: 'The Joint Commission (TJC) Ethics & Rights Standard RI.01.03.01',
         impactScore: 15,
         sourceItem: invasiveProcedures[0].name
       });

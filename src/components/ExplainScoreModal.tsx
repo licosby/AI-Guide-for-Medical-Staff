@@ -385,7 +385,7 @@ export const ExplainScoreModal: React.FC<ExplainScoreModalProps> = ({
             </div>
           </div>
 
-          {/* Section: Why this matters (Educational summary) */}
+          {/* Section: Why this matters (Clinical impact summary) */}
           <div className="bg-amber-50/70 border border-amber-200 rounded-xl p-4.5 space-y-3">
             <div className="flex items-center gap-2 text-amber-900 font-bold text-xs">
               <Info className="w-4 h-4 text-amber-600 shrink-0" />
@@ -425,7 +425,7 @@ export const ExplainScoreModal: React.FC<ExplainScoreModalProps> = ({
         <div className="px-6 py-3.5 border-t border-slate-200 bg-slate-50 flex flex-col-reverse sm:flex-row items-center justify-between gap-3">
           <div className="text-[11px] text-slate-500 flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-indigo-600" />
-            <span>Educational decision support algorithm • Transparent & explainable clinical AI</span>
+            <span>Human-centered clinical decision support • Transparent & explainable AI governance</span>
           </div>
 
           <div className="flex items-center gap-2 w-full sm:w-auto justify-end">

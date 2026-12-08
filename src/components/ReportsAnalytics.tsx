@@ -16,7 +16,7 @@ export const ReportsAnalytics: React.FC<ReportsAnalyticsProps> = ({ patients, on
           <div className="flex items-center gap-2">
             <h1 className="text-2xl font-bold text-slate-900 tracking-tight">Reports & Clinical Analytics</h1>
             <span className="bg-teal-100 text-teal-800 text-xs font-bold px-2.5 py-0.5 rounded-full">
-              Educational Cohort Data
+              Clinical Governance Cohort
             </span>
           </div>
           <p className="text-slate-500 text-sm mt-1">
@@ -63,7 +63,7 @@ export const ReportsAnalytics: React.FC<ReportsAnalyticsProps> = ({ patients, on
           </div>
           <p className="text-2xl font-extrabold text-emerald-700">99.4%</p>
           <span className="text-slate-500 text-[11px]">
-            JCAHO NPSG.03.06.01 compliant
+            The Joint Commission (TJC) NPSG.03.06.01 compliant
           </span>
         </div>
 
@@ -131,16 +131,16 @@ export const ReportsAnalytics: React.FC<ReportsAnalyticsProps> = ({ patients, on
           </div>
         </div>
 
-        {/* Clinical Learning & Decision Support Competency */}
+        {/* Clinical Governance & Decision Support Competency */}
         <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-4">
           <h2 className="text-sm font-bold text-slate-900 flex items-center gap-2">
             <TrendingUp className="w-4 h-4 text-emerald-600" />
-            <span>Training & Competency Overview</span>
+            <span>Governance & Clinical Oversight Overview</span>
           </h2>
 
           <div className="p-4 bg-slate-50 rounded-xl space-y-3 text-xs text-slate-600">
             <p className="leading-relaxed">
-              In this educational environment, clinicians and healthcare students explore how clinical decision support algorithms balance alert specificity, explainability, and prompt medication reconciliation.
+              Across regulated clinical workflows, care teams evaluate how AI decision support algorithms balance alert specificity, explainability, and timely medication reconciliation.
             </p>
             <div className="grid grid-cols-2 gap-2 text-[11px] pt-1 font-medium">
               <div className="bg-white p-2.5 rounded-lg border border-slate-200">

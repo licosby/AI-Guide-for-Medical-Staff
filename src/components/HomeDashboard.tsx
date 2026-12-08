@@ -258,7 +258,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
                   Safe-AI Decision Tree
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
-                  Interactive learning tool to understand safe vs unsafe clinical decision-making.
+                  Interactive governance tool to evaluate safe vs. unsafe clinical decision-making.
                 </p>
               </div>
             </div>
@@ -368,7 +368,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
                 Built for Healthcare. Designed for Safety.
               </h4>
               <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
-                HIPAA-compliant • JCAHO-aligned • Clinician-approved
+                HIPAA-compliant • The Joint Commission (TJC)-aligned • Clinician-approved
               </p>
             </div>
           </div>
@@ -405,16 +405,16 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             </div>
             <div className="space-y-3 text-slate-600 leading-relaxed text-sm">
               <p>
-                <strong>HCAI Compliance Assistant</strong> is an educational and clinical decision support learning platform designed to teach healthcare professionals how to evaluate AI-generated treatment plans, detect drug interactions, navigate explainability metrics, and uphold Joint Commission safety mandates.
+                <strong>HCAI Compliance Assistant</strong> is a human-centered AI governance platform for clinical and regulated enterprise workflows—enabling teams to audit AI-assisted treatment plans, verify medication safety, inspect model reasoning paths, and enforce NIST AI RMF and The Joint Commission safety guardrails.
               </p>
               <div className="grid grid-cols-2 gap-2 text-xs pt-2">
                 <div className="p-2.5 bg-blue-50/50 rounded-lg border border-blue-100">
-                  <span className="font-bold text-blue-900 block">JCAHO NPSG Aligned</span>
-                  <span className="text-slate-500 text-[11px]">Medication reconciliation & allergy cross-checking protocols</span>
+                  <span className="font-bold text-blue-900 block">The Joint Commission (TJC) NPSG Aligned</span>
+                  <span className="text-slate-500 text-[11px]">Medication reconciliation &amp; allergy cross-checking protocols</span>
                 </div>
                 <div className="p-2.5 bg-emerald-50/50 rounded-lg border border-emerald-100">
-                  <span className="font-bold text-emerald-900 block">NIST AI RMF 1.0</span>
-                  <span className="text-slate-500 text-[11px]">Governed explainability, transparency, and safety guardrails</span>
+                  <span className="font-bold text-emerald-900 block">NIST AI RMF 1.0 &amp; ISO/IEC 42001</span>
+                  <span className="text-slate-500 text-[11px]">Governed explainability, human-in-the-loop oversight, and zero-trust endpoint readiness</span>
                 </div>
               </div>
             </div>
